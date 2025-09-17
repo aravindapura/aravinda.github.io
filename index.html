@@ -1,134 +1,117 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!doctype html>
+<html lang="ru">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title>\uc0\u1052 \u1086 \u1105 \u1087 \u1086 \u1088 \u1090 \u1092 \u1086 \u1083 \u1080 \u1086 \'97 \u1054 \u1076 \u1085 \u1086 \u1089 \u1090 \u1088 \u1072 \u1085 \u1080 \u1095 \u1085 \u1099 \u1081 \u1089 \u1072 \u1081 \u1090</title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2113.3">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #000000; -webkit-text-stroke: #000000; min-height: 14.0px}
-    span.s1 {font-kerning: none}
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Моё портфолио — Одностраничный сайт</title>
+  <meta name="description" content="Короткий лендинг-страница обо мне: кто я, чем занимаюсь и как со мной связаться." />
+  <style>
+    :root{
+      --bg: #0b0f15;
+      --card: #0f1520;
+      --fg: #e6eefb;
+      --muted: #9fb0cc;
+      --accent: #6ea8fe;
+      --accent-2: #8ed1fc;
+      --ok: #38d39f;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f7f9fc; --card:#ffffff; --fg:#0d1b2a; --muted:#445b78; --accent:#2b6cb0; --accent-2:#3182ce; --ok:#159a6f; }
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji"}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{color:var(--accent-2)}
+    .wrap{max-width:900px;margin:0 auto;padding:32px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:20px;box-shadow:var(--shadow)}
+    header.hero{display:grid;gap:24px;grid-template-columns:120px 1fr;align-items:center;padding:28px}
+    .avatar{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 30% 30%, #6ea8fe, #8ed1fc 60%, transparent 61%),
+             conic-gradient(from 0deg, #5b9df5, #8ed1fc, #5b9df5);position:relative;overflow:hidden;border:2px solid rgba(255,255,255,.15)}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .chip{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);font-size:13px;color:var(--muted)}
+    h1{margin:0 0 6px 0;font-size:28px;letter-spacing:.2px}
+    .lead{margin:0;color:var(--muted)}
+    section{padding:24px 28px}
+    section h2{margin:0 0 10px 0;font-size:20px}
+    .grid{display:grid;gap:14px}
+    .skills{display:flex;gap:8px;flex-wrap:wrap}
+    .skill{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:8px 12px;border-radius:12px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:12px;background:var(--accent);color:white;font-weight:600;box-shadow:var(--shadow)}
+    .btn.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+    footer{padding:24px 28px;color:var(--muted);font-size:14px;text-align:center}
+    .divider{height:1px;background:linear-gradient(90deg, transparent, rgba(255,255,255,.1), transparent)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media (max-width:640px){
+      header.hero{grid-template-columns:1fr}
+      .avatar{justify-self:center}
+    }
   </style>
 </head>
 <body>
-<p class="p1"><span class="s1">&lt;!doctype html&gt;</span></p>
-<p class="p1"><span class="s1">&lt;html lang="ru"&gt;</span></p>
-<p class="p1"><span class="s1">&lt;head&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;Моё портфолио — Одностраничный сайт&lt;/title&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="Короткий лендинг-страница обо мне: кто я, чем занимаюсь и как со мной связаться круто.» /&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>:root{</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--bg: #0b0f15;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--card: #0f1520;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--fg: #e6eefb;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--muted: #9fb0cc;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--accent: #6ea8fe;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--accent-2: #8ed1fc;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--ok: #38d39f;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--shadow: 0 10px 30px rgba(0,0,0,.35);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>@media (prefers-color-scheme: light){</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>:root{ --bg:#f7f9fc; --card:#ffffff; --fg:#0d1b2a; --muted:#445b78; --accent:#2b6cb0; --accent-2:#3182ce; --ok:#159a6f; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji"}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>a{color:var(--accent);text-decoration:none}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>a:hover{color:var(--accent-2)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.wrap{max-width:900px;margin:0 auto;padding:32px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:20px;box-shadow:var(--shadow)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>header.hero{display:grid;gap:24px;grid-template-columns:120px 1fr;align-items:center;padding:28px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.avatar{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 30% 30%, #6ea8fe, #8ed1fc 60%, transparent 61%),</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">             </span>conic-gradient(from 0deg, #5b9df5, #8ed1fc, #5b9df5);position:relative;overflow:hidden;border:2px solid rgba(255,255,255,.15)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.chip{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);font-size:13px;color:var(--muted)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>h1{margin:0 0 6px 0;font-size:28px;letter-spacing:.2px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.lead{margin:0;color:var(--muted)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>section{padding:24px 28px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>section h2{margin:0 0 10px 0;font-size:20px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.grid{display:grid;gap:14px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.skills{display:flex;gap:8px;flex-wrap:wrap}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.skill{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:8px 12px;border-radius:12px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.btn{display:inline-block;padding:10px 14px;border-radius:12px;background:var(--accent);color:white;font-weight:600;box-shadow:var(--shadow)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.btn.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>footer{padding:24px 28px;color:var(--muted);font-size:14px;text-align:center}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.divider{height:1px;background:linear-gradient(90deg, transparent, rgba(255,255,255,.1), transparent)}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>@media (max-width:640px){</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>header.hero{grid-template-columns:1fr}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.avatar{justify-self:center}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
-<p class="p1"><span class="s1">&lt;body&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- \u0413\u0414\u0415\u0427\u0422\u041e \u041f\u041e\u041c\u0415\u041d\u042F\u0422\u042C:</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>1) Имя, роль, краткое описание — ниже в &lt;h1&gt; и &lt;p class="lead"&gt;.</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>2) Ссылки — замените href у кнопок и контактов.</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>3) Навыки — отредактируйте список .skills.</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>--&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;main class="wrap card"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;header class="hero"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="avatar" aria-hidden="true"&gt;&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Ваше имя&lt;/h1&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="lead"&gt;Начинающий веб‑разработчик. Люблю простые решения и понятный UX.&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="badges"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="chip"&gt;#frontend&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="chip"&gt;#html&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="chip"&gt;#css&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="cta"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a class="btn" href="mailto:you@example.com"&gt;Написать мне&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a class="btn secondary" href="#portfolio"&gt;Портфолио&lt;/a&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="divider" role="presentation"&gt;&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section id="about"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Обо мне&lt;/h2&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="grid"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Привет! Я изучаю создание веб‑приложений и делаю свои первые проекты. Этот сайт — мой старт: коротко о себе, навыки и контакты. Ниже позже добавлю мини‑портфолио.&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section id="skills"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Навыки&lt;/h2&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="skills"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="skill"&gt;HTML5&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="skill"&gt;CSS3&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="skill"&gt;Git &amp; GitHub&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="skill"&gt;Figma (базово)&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section id="portfolio"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Проекты&lt;/h2&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p&gt;Скоро тут появятся ссылки на мои проекты.&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section id="contacts"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Контакты&lt;/h2&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p&gt;Email: &lt;a href="mailto:you@example.com"&gt;you@example.com&lt;/a&gt;&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p&gt;Telegram: &lt;a href="https://t.me/your_nick" target="_blank" rel="noreferrer"&gt;@your_nick&lt;/a&gt;&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p&gt;GitHub: &lt;a href="https://github.com/your-username" target="_blank" rel="noreferrer"&gt;github.com/your-username&lt;/a&gt;&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;small&gt;© &lt;span id="y"&gt;&lt;/span&gt; Ваше имя&lt;/small&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// Обновляет год в подвале автоматически</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById('y').textContent = new Date().getFullYear();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+  <!-- \u0413\u0414\u0415\u0427\u0422\u041e \u041f\u041e\u041c\u0415\u041d\u042F\u0422\u042C:
+    1) Имя, роль, краткое описание — ниже в <h1> и <p class="lead">.
+    2) Ссылки — замените href у кнопок и контактов.
+    3) Навыки — отредактируйте список .skills.
+  -->
+  <main class="wrap card">
+    <header class="hero">
+      <div class="avatar" aria-hidden="true"></div>
+      <div>
+        <h1>Ваше имя</h1>
+        <p class="lead">Начинающий веб‑разработчик. Люблю простые решения и понятный UX.</p>
+        <div class="badges">
+          <span class="chip">#frontend</span>
+          <span class="chip">#html</span>
+          <span class="chip">#css</span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="mailto:you@example.com">Написать мне</a>
+          <a class="btn secondary" href="#portfolio">Портфолио</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="divider" role="presentation"></div>
+
+    <section id="about">
+      <h2>Обо мне</h2>
+      <div class="grid">
+        <p>Привет! Я изучаю создание веб‑приложений и делаю свои первые проекты. Этот сайт — мой старт: коротко о себе, навыки и контакты. Ниже позже добавлю мини‑портфолио.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Навыки</h2>
+      <div class="skills">
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">Git & GitHub</span>
+        <span class="skill">Figma (базово)</span>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Проекты</h2>
+      <p>Скоро тут появятся ссылки на мои проекты.</p>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакты</h2>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <p>Telegram: <a href="https://t.me/your_nick" target="_blank" rel="noreferrer">@your_nick</a></p>
+      <p>GitHub: <a href="https://github.com/your-username" target="_blank" rel="noreferrer">github.com/your-username</a></p>
+    </section>
+
+    <footer>
+      <small>© <span id="y"></span> Ваше имя</small>
+    </footer>
+  </main>
+
+  <script>
+    // Обновляет год в подвале автоматически
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
